@@ -1,0 +1,547 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.overflow-x-hidden {
+    overflow-x: hidden;
+}
+
+.text-c {
+    text-align: center;
+}
+
+.font-40 {
+    font-size: 40px;
+}
+
+.font-35 {
+    font-size: 35px;
+}
+
+.font-30 {
+    font-size: 30px;
+}
+
+.font-28 {
+    font-size: 28px;
+}
+
+.font-25 {
+    font-size: 25px;
+}
+.font-20 {
+    font-size: 20px;
+}
+.font-16 {
+    font-size: 16px;
+}
+
+.font-14 {
+    font-size: 14px;
+}
+
+.font-12 {
+    font-size: 12px;
+}
+
+.font-10 {
+    font-size: 10px;
+}
+
+.font-weight-100 {
+    font-weight: 100;
+}
+
+.font-weight-200 {
+    font-weight: 200;
+}
+
+.font-weight-400 {
+    font-weight: 400;
+}
+
+.font-weight-500 {
+    font-weight: 500;
+}
+
+.font-weight-600 {
+    font-weight: 600;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.w-50 {
+    width: 50%;
+}
+
+.w-40 {
+    width: 40%;
+}
+
+.w-20 {
+    width: 20%;
+}
+
+.w-15 {
+    width: 15%;
+}
+.w-10 {
+    width: 10%;
+}
+
+.w-25 {
+    width: 25%;
+}
+
+.w-70 {
+    width: 70%;
+}
+
+.w-75 {
+    width: 75%;
+}
+
+.w-80 {
+    width: 80%;
+}
+
+.w-65 {
+    width: 65%;
+}
+
+.w-60 {
+    width: 60%;
+}
+
+.w-30 {
+    width: 30%;
+}
+
+.w-32 {
+    width: 32%;
+}
+
+.w-34 {
+    width: 33.3%;
+}
+
+.w-38 {
+    width: 38%;
+}
+
+.h-30r {
+    height: 30rem;
+}
+
+.h-16r {
+    height: 16.5rem;
+}
+.h-25r {
+    height: 25rem;
+}
+
+.h-100 {
+    height: 100%;
+}
+
+.h-50 {
+    height: 50%;
+}
+
+.h-70 {
+    height: 70%;
+}
+
+.h-80 {
+    height: 80%;
+}
+
+.h-47 {
+    height: 47.5%;
+}
+
+.m-2 {
+    margin: 2%;
+}
+
+.my-10 {
+    margin: 0 10%;
+}
+
+.my-2 {
+    margin: 0 2%;
+}
+
+.mx-1 {
+    margin: 1% 0;
+}
+
+.mt-2 {
+    margin-top: 2%;
+}
+
+.mt-1 {
+    margin-top: 1%;
+}
+.mt-4 {
+    margin-top: 4%;
+}
+
+.mt-6 {
+    margin-top: 6%;
+}
+
+.p-05 {
+    padding: 0.5%;
+}
+
+.p-1 {
+    padding: 1%;
+}
+
+.p-2 {
+    padding: 2%;
+}
+.p-3 {
+    padding: 3%;
+}
+.p-4 {
+    padding: 4%;
+}
+.p-8 {
+    padding: 8%;
+}
+
+.py-1 {
+    padding: 0 1%;
+}
+.py-2 {
+    padding: 0 2%;
+}
+.py-3 {
+    padding: 0 3%;
+}
+
+.py-15 {
+    padding: 0 15%;
+}
+
+.py-25 {
+    padding: 0 25%;
+}
+
+.py-5 {
+    padding: 0 5%;
+}
+
+.px-1 {
+    padding: 1% 0;
+}
+
+.px-105 {
+    padding: 1.5% 0;
+}
+
+.px-2 {
+    padding: 2% 0;
+}
+
+.px-3 {
+    padding: 3% 0;
+}
+
+.px-5 {
+    padding: 5% 0;
+}
+
+.py-10 {
+    padding: 0 10%;
+}
+
+.pl-1 {
+    padding-left: 2%;
+}
+
+.pr-1 {
+    padding-right: 1%;
+}
+
+.pr-10 {
+    padding-right: 10%;
+}
+
+.pb-2 {
+    padding-bottom: 2%;
+}
+
+.p-05-105 {
+    padding: 0.5% 1.5%;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.d-flex-column {
+    display: flex;
+    flex-direction: column;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.justify-evenly {
+    justify-content: space-evenly;
+}
+
+.justify-center {
+    justify-self: center;
+}
+
+.border-bottom {
+    border-bottom: 1px solid grey;
+}
+
+.border-right {
+    border-right: 1px solid grey;
+}
+
+.border-left {
+    border-left: 2px solid #84D187;
+}
+
+.overflow-x-hidden {
+    overflow-x: hidden;
+}
+
+.bg-black {
+    background-color: black;
+}
+
+.bg-orange {
+    background-color: #FF8A00;
+}
+
+.color-orange {
+    color: #FF8A00;
+}
+
+.color-white {
+    color: #fff;
+}
+
+.color-gray {
+    color: #999999;
+}
+
+.color-green {
+    color: #00B207;
+}
+
+.color-yellow {
+    color: #FCC900;
+}
+
+.color-light-black {
+    color: #4D4D4D;
+}
+
+.color-black {
+    color: #000;
+}
+
+.bg-light-gray {
+    background-color: #F7F7F7;
+}
+
+.bg-green {
+    background-color: #00B207;
+}
+
+.bg-white {
+    background-color: #fff;
+}
+
+.border-none {
+    border: none;
+}
+
+.aspect-ratio {
+    aspect-ratio: 1/1;
+}
+
+.text-2 {
+    background-image: url("1a38ed3e9aabb671cc35be935fcff80a3b3c0f69.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.text-3 {
+    background-image: url("a4634113f6d6a27ca8a91430a85ffc7700edf9ab.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.text-1 {
+    background-image: url("0c993fa1e3446b7d29575d3d991b00a479103bab.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+a {
+    text-decoration: none;
+}
+.border-radiust-10{
+    border-radius: 10px 10px 0 0;
+}
+.border-radius-10 {
+    border-radius: 10px;
+}
+.border-radius-4 {
+    border-radius: 4px;
+}
+
+.nav3 select:hover {
+    color: #fff;
+}
+
+.text-sec1 {
+    padding: 8% 4%;
+}
+
+.line-height-2 {
+    line-height: 2rem;
+}
+
+.line-height-105 {
+    line-height: 1.5rem;
+}
+
+.btn-shop {
+    padding: 1.7% 2%;
+    border-radius: 20px;
+}
+
+.border {
+    border: 1px solid #E6E6E6;
+}
+
+.align-content-c {
+    align-content: center;
+}
+
+.box-shadow {
+    box-shadow: 1px 1px 15px 1px #00260314;
+    ;
+}
+
+.sale {
+    background-color: hsl(1, 79%, 60%);
+    padding: 1.2%;
+    border-radius: 5px;
+    font-size: 12px;
+    width: 26%;
+    top: 4%;
+}
+
+.cir {
+    background-color: #F2F2F2;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+}
+.cir-white {
+    background-color: #fff;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+}
+.cir-green {
+    background-color: #00B207;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+}
+
+.list-style-none {
+    list-style: none;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.relative {
+    position: relative;
+}
+
+.absolute {
+    position: absolute;
+}
+
+.imgsec {
+    background-image: url("8a3f3ac5cfb7c4dbc3d5547d1dd9274c56b0615e.jpg");
+    background-position: bottom;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.Add-Card {
+    height: 50px;
+    border-radius: 25px;
+}
+.sale-50 {
+    background-color: hsl(1, 79%, 60%);
+    padding: 1.2%;
+    border-radius: 5px;
+    width: 14%;
+    top: 4%;
+    left: 4%;
+}
+.best-sale{
+    background-color: #2388FF;
+    padding: 1.2%;
+    border-radius: 5px;
+    width: 14%;
+    top: 4%;
+    left: 19%;
+}
+.summer-sale{
+    background-image: url(736ac341802327b2806c879e76b9b8612d16e984.jpg);
+    background-position: bottom;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.sum-sale{
+    right: 10%;
+    top: 20%;
+}
+.date{
+    bottom: 34%;
+    width: 45px;
+    height: 45px;
+    left: 5%;
+    padding: 1.5%;
+}
+.pro-img{
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+}
+.align-items-center{
+    align-items: center;
+}
+.card:hover{
+    border: 2px solid #20B52652;
+}
